@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Student Management System</h1>
+
+    <!-- Authentication Section -->
+
+    <div id="authSection">
+
+        <h2>Signup</h2>
+
+        <input type="text"
+               id="signupUsername"
+               placeholder="Username">
+
+        <input type="password"
+               id="signupPassword"
+               placeholder="Password">
+
+        <button onclick="signup()">
+            Signup
+        </button>
+
+        <hr>
+
+        <h2>Login</h2>
+
+        <input type="text"
+               id="loginUsername"
+               placeholder="Username">
+
+        <input type="password"
+               id="loginPassword"
+               placeholder="Password">
+
+        <button onclick="login()">
+            Login
+        </button>
+
+    </div>
+
+    <br>
+
+    <button id="logoutBtn"
+            onclick="logout()"
+            style="display:none;">
+        Logout
+    </button>
+
+    <hr>
+
+    <!-- Student Section -->
+
+    <div id="studentSection" style="display:none;">
+
+        <div class="form">
+
+            <input type="hidden" id="studentId">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Student Name"
+            >
+
+            <input
+                type="number"
+                id="age"
+                placeholder="Age"
+            >
+
+            <input
+                type="text"
+                id="course"
+                placeholder="Course"
+            >
+
+            <button id="saveBtn" onclick="saveStudent()">
+                Save Student
+            </button>
+
+            <button id="cancelBtn"
+                    onclick="clearForm()"
+                    style="display:none;">
+                Cancel
+            </button>
+
+        </div>
+
+        <p id="message"></p>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Course</th>
+                    <th>Actions</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="studentTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
